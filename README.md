@@ -7,7 +7,7 @@
 
 *anthropologist · systems thinker · python for social research*
 
-a master's student in anthropology, working where social research meets computational methods — building python pipelines that put quantitative weight behind qualitative, ethnographic questions. there is a thesis; it is in the final, slightly tense stretch before submission.
+a master's student in anthropology, working where social research meets computational methods — building python pipelines that put quantitative weight behind qualitative, ethnographic questions. there is a thesis; it is deposited and with the jury, which is its own slightly tense stretch.
 
 the day job is data annotation: training and evaluating ai models. it is also where the coding got real — somewhere between scripts that ran once and repositories a stranger could, in principle, read. lately the work has widened: client websites built to outlive their developer, and a workshop of private experiments that surface here when they are ready to be seen.
 
@@ -39,9 +39,9 @@ biological statuses, borrowed from the garden — ▲ growing · ◐ dormant · 
 
 | | project | what it is |
 |---|---|---|
-| ○ | **[un jardín cibernético](https://9scorp4.github.io)** | a personal site that declines to be a portfolio — field notes, generative p5.js sketches, research dispatches. a cybernetic garden, built with astro. |
+| ▲ | **[metalogue](https://metalogue.org)** | a personal site that explains itself by showing its seam. every page is a leaf with two faces: the recto says a thing plainly, the verso answers it. a journal and the projects it grows from, ported organ by organ from an earlier garden. static, built with astro, no trackers. |
 | ▲ | **[inhudins.org](https://inhudins.org)** | client work: rebuilding a research institute's site off google sites onto an owner-editable, bilingual stack — sveltekit, storyblok, cloudflare pages. the principle: content exists once and is referenced everywhere it appears. |
-| ◐ | **[annotation swiss knife](https://github.com/9scorp4/annotator-swiss-knife)** | cross-platform python toolkit, gui and cli, for data-annotation work. ~10k lines, 1,000+ tests, full ci/cd. it ships. |
+| ○ | **tehuelche talking dictionary** | technical assistance on a talking dictionary of aonekko 'a'ien (tehuelche), with the université de montréal and the living tongues institute. language documentation, where the tooling serves the speakers' words. |
 
 the rest of the garden is behind the hedge — private repos in various states of growth. they come out when they're ready.
 
@@ -94,7 +94,7 @@ ethnographic methods · cultural analysis · systems theory · language document
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicag/)
 
-[un jardín cibernético](https://9scorp4.github.io)
+[metalogue.org](https://metalogue.org)
 
 ---
 
